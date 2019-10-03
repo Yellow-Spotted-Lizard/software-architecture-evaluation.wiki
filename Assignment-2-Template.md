@@ -1,30 +1,46 @@
-# 1	Introduction and Evaluation Process (Group)
+# Introduction and Evaluation Process (Group)
 
-# 2	Group member 1 (Total 10 scenarios)
-## 2.1	Architecture 1
-### 2.1.1	Scenario 1
-### 2.1.2	Scenario 2
-### 2.1.3	Recommendations (Optional)
+## Evaluaton Process
 
-## 2.2	Architecture 2
-### 2.2.1	Scenario 1
-### 2.2.2	Scenario 2
+### Preparation:
+A2: Evaluation team (5 minutes)
+A3: First meeting (10 minutes)
 
-# 3	Group member 2
-## 3.1	Architecture 1
-### 3.1.1	Scenario 1
-### 3.1.2	Scenario 2
+### Evaluation
+B2-3: Drivers and architecture presentation (10 mins)
+C1: Identifying Architectural Decisions (15 mins)
+C2: Generating Utility tree with Scenarios (30 mins)
+C4: Analyzing scenarios (1 hour)
 
-## 3.2	Architecture 2
-### 3.2.1	Scenario 1
-### 3.2.2	Scenario 2
+### Follow Up
+Present findings as assessment 2 report (? Hours)
 
-# 4	Group member 3
-## 4.1	Architecture 1
-### 4.1.1	Scenario 1
-### 4.1.2	Scenario 2
+# Group member 1 (Total 10 scenarios)
 
-## 4.2	Architecture 2
-### 4.2.1	Scenario 1
-### 4.2.2	Scenario 2
+## Architecture 1
+### Scenario 1
+### Scenario 2
+### Recommendations (Optional)
+
+## Architecture 2
+### Scenario 1
+### Scenario 2
+
+# Group member 2
+## Architecture 1
+### Scenario 1
+### Scenario 2
+
+## Architecture 2
+### Scenario 1
+### Scenario 2
+
+# Group member 3
+## Architecture 1
+### Scenario 1
+### Scenario 2
+
+## Architecture 2
+### Scenario 1
+### Scenario 2
 
