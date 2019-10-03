@@ -1,16 +1,35 @@
 # Introduction and Evaluation Process (Group)
 
-## Evaluaton Process
+## Evaluation Process
 
 ### Preparation:
+
 - A2: Evaluation team (5 minutes)
+
+    + Oleg
+    + Siyu
+    + Stone
+
 - A3: First meeting (10 minutes)
+  
+    On the first meeting, we figure out the detailed steps and checklist of our evaluation process
 
 ### Evaluation
+
 - B2-3: Drivers and architecture presentation (10 mins)
+  + present business drivers
+  + present architecture 
+
 - C1: Identifying Architectural Decisions (15 mins)
+
 - C2: Generating Utility tree with Scenarios (30 mins)
-- C4: Analyzing scenarios (1 hour)
+
+- C4: Analyzing scenarios (1 hour).
+  We are going to evaluate the following aspects:
+  + sufficiency of architecture
+  + risks
+  + sensitivity
+  + trade-off
 
 ### Follow Up
 - Present findings as assessment 2 report (? Hours)
