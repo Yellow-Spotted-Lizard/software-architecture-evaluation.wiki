@@ -7,7 +7,7 @@
 - A2: Evaluation team (5 minutes)
 
     + Oleg
-    + Siyu
+    + Siyu(Kris)
     + Stone
     + Pelvin
 
@@ -34,6 +34,14 @@
 
 ### Follow Up
 - Present findings as assessment 2 report (? Hours)
+
+## Utility Trees
+
+### Architecture 1
+
+### Architecture 2
+
+### Architecture 3
 
 
 # Group member 1 (Total 10 scenarios)
