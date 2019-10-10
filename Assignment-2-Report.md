@@ -9,6 +9,7 @@
     + Oleg
     + Siyu
     + Stone
+    + Pelvin
 
 - A3: First meeting (10 minutes)
   
@@ -34,6 +35,7 @@
 ### Follow Up
 - Present findings as assessment 2 report (? Hours)
 
+
 # Group member 1 (Total 10 scenarios)
 
 ## Architecture 1
@@ -45,6 +47,7 @@
 ### Scenario 1
 ### Scenario 2
 
+
 # Group member 2
 ## Architecture 1
 ### Scenario 1
@@ -54,7 +57,20 @@
 ### Scenario 1
 ### Scenario 2
 
+
 # Group member 3
+
+## Architecture 1
+### Scenario 1
+### Scenario 2
+
+## Architecture 2
+### Scenario 1
+### Scenario 2
+
+
+# Group member 4
+
 ## Architecture 1
 ### Scenario 1
 ### Scenario 2
