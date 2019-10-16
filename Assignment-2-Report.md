@@ -7,7 +7,7 @@
 - A2: Evaluation team (5 minutes)
 
     + Oleg
-    + Siyu(Kris)
+    + Siyu(Chris)
     + Stone
     + Pelvin
 
@@ -37,11 +37,33 @@
 
 ## Utility Trees
 
-### Architecture 1
+### Knowledge Assistant
 
-### Architecture 2
+- Maintainability
 
-### Architecture 3
+  + Modularity
+
+    - Decomposition & Decoupling
+      - decomposition between UI and service
+      - decoupling between AI extractors and knowledge base
+    
+    - Abstraction
+      - abstraction of knowledge representation from physical storage
+
+  + Modifiability
+
+    - modification of AI extraction algorithms does not affect other system parts
+    - adding a new scheme of knowledge representation can co-exists with existing ones 
+
+- Performance
+
+  - Resource Utilization
+
+- Scalability
+
+  + Scale the database for larger amount of data with adding more storage nodes only
+  + Scale the service for number of requests with adding more service nodes only
+
 
 
 # Group member 1 (Total 10 scenarios)
