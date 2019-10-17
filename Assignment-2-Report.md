@@ -131,26 +131,26 @@
 
 - Security  
 
- + Confidentiality  
+  + Confidentiality  
 
-  - Applications can only be accessed by authorized persons  
+    - Applications can only be accessed by authorized persons  
 
 - Maintainability  
 
- + Modifiability  
+  + Modifiability  
 
-  - The default SIM card information can be changed at any time  
+    - The default SIM card information can be changed at any time  
 
 - Performance  
 
- + Time behaviour  
+  + Time behaviour  
 
-  - After receiving the alert ringing command, execute it within 1 second  
-  - After receiving the data cleaning command, execute it within 1 minute  
+    - After receiving the alert ringing command, execute it within 1 second  
+    - After receiving the data cleaning command, execute it within 1 minute  
 
 - Accuracy  
 
- + Locate the longitude and latitude of the device every 10 minutes, and constantly update the real-time location  
+  + Locate the longitude and latitude of the device every 10 minutes, and constantly update the real-time location  
 
 # Group member 1 (Total 10 scenarios)
 
