@@ -39,6 +39,8 @@
 
 ### Knowledge Assistant (Stone)
 
+#### Tree
+
 - Maintainability
 
   + Modularity
