@@ -127,7 +127,7 @@
 | 9 | Setting parameters while recording |
 | 10 | Changing parameters while live a performance |
 
-### Mobile security system
+### Mobile security system (Chris)
 
 - Security
 
