@@ -187,6 +187,68 @@
 | 9 | Automatic detection of SIM card status |
 | 10 | On-time updating the real-time position |
 
+### Face Recognition System (Pelvin) 
+
+#### Concerns
+
+| Concern | Point of view | QA |
+| ------- | ------------- | -- |
+| The photos captured will be accurate and process the attendance without failure with accurate results | Faculty | Functional completeness |
+| I can’t retrieve the spread sheet from the database  | Student | Availability |
+| I can’t load the created by me project vie wireless network from my mobile device | Student | Integrity |
+
+#### Tree
+
+- Functional suitability  
+
+  + Functional completeness  
+  
+    - Active and accurate camera 
+
+- Security   
+
+  + Confidentiality  
+
+    - Authorized accessing the program 
+    - Authorized accessing for each individual student  
+
+  + Integrity  
+
+    - The data must not be misplaced. 
+    - Uploading the data to the system without errors
+
+- Reliability  
+
+  + Availability  
+
+    - The accurate attendance in order to proceed with the marking scheme 
+    - Rendered excel sheet with precise data 
+
+- Performance efficiency  
+
+  + Time behavior  
+
+    - Matching the image with the database on time  
+    - The attendance marking must be produced on time after every sign in and sign out  
+    - Marked excel sheet must be displayed after the class is dispersed 
+
+#### Scenarios
+
+| # | Scenario |
+| - | -------- |
+| 1 | Active and accurate camera |
+| 2 | Authorized accessing the program |
+| 3 | Authorized accessing for each individual student |
+| 4 | The data must not be misplaced |
+| 5 | Uploading the data to the system without errors |
+| 6 | The accurate attendance in order to proceed with the marking scheme |
+| 7 | Rendered excel sheet with precise data |
+| 8 | Matching the image with the database on time |
+| 9 | The attendance marking must be produced on time after every sign in and sign out |
+| 10 | Marked excel sheet must be displayed after the class is dispersed |
+
+
+
 # Group member 1 (Total 10 scenarios)
 
 ## Architecture 1
