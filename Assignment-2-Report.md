@@ -64,6 +64,68 @@
   + Scale the database for larger amount of data with adding more storage nodes only
   + Scale the service for number of requests with adding more service nodes only
 
+### Equipment integration system  
+
+#### Concerns
+
+| Concern | Point of view | QA |
+| ------- | ------------- | -- |
+| The created by me program sounds cause different influence on settings of different target devices | Designer | Functional completeness |
+| The created by me program is accessible to the musician that hasn’t got permission on it | Designer | Confidentiality |
+| I can’t load the created by me project vie wireless network from my mobile device | Musician | Availability |
+| The loaded project has a different sound set compare the latest saving | Musician | Integrity |
+| Uploading the project into stage equipment set takes more than 30 seconds | Engineer | Time behaviour |
+| While recording session, setting the real-time parameters takes more than 20 millisecond | Producer | Time behaviour |
+
+#### Tree
+
+- Functional suitability  
+
+  + Functional completeness  
+  
+    - Uploading the parameter set to the device
+
+- Security   
+
+  + Confidentiality  
+
+    - Authorized opening the program  
+    - Authorized opening the project  
+
+  + Integrity  
+
+    - Immutable uploading the project to equipment  
+    - Immutable uploading the program to equipment  
+
+- Reliability  
+
+  + Availability  
+
+    - Getting access to the program  
+    - Getting access to the project  
+
+- Performance efficiency  
+
+  + Time behaviour  
+
+    - On-time uploading the set programs to the equipment  
+    - Setting parameters while recording  
+    - Changing parameters while live a performance  
+
+#### Scenarios
+
+| # | Scenario |
+| - | -------- |
+| 1 | Uploading the parameter set to the device |
+| 2 | Authorized opening the program |
+| 3 | Authorized opening the project |
+| 4 | Immutable uploading the project to equipment |
+| 5 | Immutable uploading the program to equipment |
+| 6 | Getting access to the program |
+| 7 | Getting access to the project |
+| 8 | On-time uploading the set programs to the equipment |
+| 9 | Setting parameters while recording |
+| 10 | Changing parameters while live a performance |
 
 
 # Group member 1 (Total 10 scenarios)
