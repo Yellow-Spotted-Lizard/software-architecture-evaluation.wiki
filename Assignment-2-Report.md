@@ -152,6 +152,21 @@
 
   + Locate the longitude and latitude of the device every 10 minutes, and constantly update the real-time location  
 
+#### Scenarios
+
+| # | Scenario |
+| - | -------- |
+| 1 | Authorized access to the system |
+| 2 | Setting security phone number and password |
+| 3 | Setting system default SIM card number |
+| 4 | Changing the system default SIM card information |
+| 5 | Receiving and identifying command SMS |
+| 6 | On-time executing alarm ringing command |
+| 7 | Executing location tracking command |
+| 8 | On-time executing data cleaning command |
+| 9 | Automatic detection of SIM card status |
+| 10 | On-time updating the real-time position |
+
 # Group member 1 (Total 10 scenarios)
 
 ## Architecture 1
