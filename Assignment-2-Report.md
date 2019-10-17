@@ -37,7 +37,7 @@
 
 ## Utility Trees
 
-### Knowledge Assistant
+### Knowledge Assistant (Stone)
 
 - Maintainability
 
@@ -64,7 +64,7 @@
   + Scale the database for larger amount of data with adding more storage nodes only
   + Scale the service for number of requests with adding more service nodes only
 
-### Equipment integration system  
+### Equipment integration system (Oleg) 
 
 #### Concerns
 
