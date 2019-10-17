@@ -55,14 +55,30 @@
     - modification of AI extraction algorithms does not affect other system parts
     - adding a new scheme of knowledge representation can co-exists with existing ones 
 
-- Performance
-
-  - Resource Utilization
-
 - Scalability
 
   + Scale the database for larger amount of data with adding more storage nodes only
   + Scale the service for number of requests with adding more service nodes only
+
+- Performance
+
+  + Resource Utilization
+    - minimize the resource required by system when performing its function normally
+
+#### Scenarios
+
+| # | Scenario |
+| - | -------- |
+| 1 | user searches by keywords |
+| 2 | user explores the knowledge base |
+| 3 | user modifies the records in knowledge base |
+| 4 | user select different visualization method |
+| 5 | developer modify or add new AI extraction |
+| 6 | developer modify or add new knowledge representation scheme |
+| 7 | developer modify or add new knowledge visualization algorithm |
+| 8 | handle more data as the AI extractor extracts more records |
+| 9 | handle more requests when number of users increases |
+| 10 | minimize the resource while keep the function |  
 
 ### Equipment integration system (Oleg) 
 
