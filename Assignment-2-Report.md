@@ -274,7 +274,9 @@
 # Group member 3
 
 ## Architecture 1
+
 ### Scenario 1
+
 ### Scenario 2
 
 ## Architecture 2
@@ -292,3 +294,137 @@
 ### Scenario 1
 ### Scenario 2
 
+
+# Group member 4 (Stone Fang)
+
+## Architecture 1: Mobile security system (Chris) 
+
+### Scenario 6
+
+- Scenario: On-time executing alarm ringing command
+- Attribute: Performance - Time behaviour
+- Stimulus: receiving an alarm ringing command
+- Response: execution of alarm ringing command within 1 second after receiving it.
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+SMS receive server | the processing delay will increase as the number of users grows. | | Temporarily unavailable of SMS server| 
+Security number database |
+
+
+### Scenario 7
+
+- Scenario: locating device
+- Attribute: Accuracy
+- Stimulus: End user wish to locate the device
+- Response: return the longitude and latitude of the device with error less than five meters.
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+GPS service | | | GPS signal weak or lost |
+
+### Scenario 8
+
+- Scenario: On-time executing data cleaning command
+- Attribute: Performance - Time behavior
+- Stimulus: user's request of cleaning data
+- Response: wipe all user data and factory reset within 1 minutes 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 9
+
+Scenario: Automatic detection of SIM card status |
+- Scenario: Executing location tracking command
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 10
+
+Scenario: On-time updating the real-time position |
+- Scenario: Executing location tracking command
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+
+## Architecture 2: Face Recognition System (Pelvin)
+
+
+### Scenario 6:
+
+- scenario: The accurate attendance in order to proceed with the marking scheme
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 7:
+
+- scenario: Rendered excel sheet with precise data
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 8:
+
+- scenario: Matching the image with the database on time
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 9:
+
+- scenario: The attendance marking must be produced on time after every sign in and sign out
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
+
+### Scenario 10:
+
+- scenario: Marked excel sheet must be displayed after the class is dispersed
+- Attribute: 
+- Stimulus: 
+- Response: 
+
+Architectural decisions:
+
+Architectural decision | Sensitivity | Trade-off | Risk | Non-risk
+-----------------------|-------------|-----------|-----|----------
