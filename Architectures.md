@@ -14,5 +14,5 @@
 
 ## Music Studio Equipment Integration System  
 
-[Music Studio Equipment Integration System.pdf](doc/Music-Studio-Equipment-Integration-System.pdf)
+[Music-Studio-Equipment-Integration-System.pdf](doc/Music-Studio-Equipment-Integration-System.pdf)
 
